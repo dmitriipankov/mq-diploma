@@ -986,7 +986,7 @@ a {
  }
 }
 
-@media (min-width: 641px) and (max-width: 1199px) and (orientation: landscape) {
+@media (min-height: 641px) and (min-width: 641px) and (max-width: 1199px) and (orientation: landscape) {
  .trend-card {
   width: calc((100% / 4) - 2.25px);
  }
