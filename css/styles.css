@@ -332,7 +332,7 @@ a {
  text-align: center;
  font-weight: 700;
  text-transform: uppercase;
- margin-bottom: 25px;
+ margin-bottom: 23px;
 }
 
 .trends-wrp {
@@ -347,28 +347,34 @@ a {
  background-color: #666666;
  position: relative;
  box-sizing: content-box;
+ background-size: cover;
+ background-position: center top;
+ background-repeat: no-repeat;
+ display: flex;
+ align-items: flex-end;
 }
 
-.card-img {
- width: 100%;
- height: 100%;
- object-fit: cover;
- position: absolute;
- z-index: 1;
+.first-card{
+  background-image: url(../images/trend1.jpg);   
 }
 
-.trend-card::after {
- z-index: 2;
+.second-card{
+  background-image: url(../images/trend2.jpg);  
 }
+
+.third-card{
+  background-image: url(../images/trend3.jpg);  
+}
+
+.fourth-card{
+  background-image: url(../images/trend4.jpg);  
+}  
 
 .card-content {
- position: absolute;
- margin: auto 15px 15px 15px;
+ margin: 15px 15px 15px 15px;
  padding: 33px 28px 27px 19px;
- right: 0;
- bottom: 0;
- left: 0;
- z-index: 3;
+ position: relative;
+ z-index: 1;
  border: 3px solid #b59f5b;
 }
 
@@ -415,7 +421,7 @@ a {
 }
 
 .post:last-child {
- margin-bottom: 44px;
+ margin-bottom: 45px;
 }
 
 .post-img {
@@ -490,11 +496,11 @@ a {
 }
 
 .side-bar-section {
- margin-bottom: 42px;
+ margin-bottom: 44px;
 }
 
 .side-bar-section:last-child {
- margin-bottom: 33px;
+ margin-bottom: 34px;
 }
 
 .side-bar-section-title {
@@ -523,8 +529,8 @@ a {
 
 .new-post {
  display: flex;
- padding-top: 4px;
- margin-bottom: 18px;
+ padding-top: 5px;
+ margin-bottom: 17px;
 }
 
 .new-post-img {
@@ -553,7 +559,7 @@ a {
 
 .new-post-search {
  display: flex;
- margin-top: 61px;
+ margin-top: 59px;
 }
 
 .field {
@@ -610,7 +616,7 @@ a {
 
 .button-email {
  width: 100%;
- margin-top: 16px;
+ margin-top: 15px;
 }
 
 .button-search:hover,
@@ -630,7 +636,7 @@ a {
  font-weight: 700;
  text-transform: uppercase;
  border: 3px solid #ededed;
- padding: 4px 13px;
+ padding: 3px 13px;
  color: #161516;
  line-height: 1.5;
 }
@@ -682,18 +688,18 @@ a {
  display: flex;
  flex-direction: column;
  align-items: center;
- margin: 4px auto 46px 0;
+ margin: 5px auto 45px 0;
  padding: 0 23px;
 }
 
-.craft-img {
- max-width: 100%;
- object-fit: contain;
+.craft-img,.card__image {
+ object-fit: cover;
+ width: 100%;
 }
 
 .craft-card {
- max-width: 300px;
- margin-top: -10px;
+ max-width: 100%;
+ margin-top: -7px;
  padding-top: 20px;
  outline: 3px solid #b59f5b;
  outline-offset: 20px;
@@ -704,7 +710,7 @@ a {
  font-size: 17px;
  font-weight: bold;
  text-transform: uppercase;
- margin-top: 15px;
+ margin-top: 13px;
  margin-bottom: 0px;
 }
 
@@ -728,8 +734,8 @@ a {
  display: flex;
  justify-content: space-between;
  align-items: flex-end;
- margin-top: 20px;
- margin-bottom: 3px;
+ margin-top: 23px;
+ margin-bottom: 0px;
  position: relative;
 }
 
@@ -821,13 +827,16 @@ a {
   min-height: 596px;
   padding: 54px 30px 30px 30px;
  }
+
  .form-feedback::after {
   top: -36px;
   right: 0px;
  }
+
  .feedback-title {
   font-size: 18px;
  }
+
  .feedback-title::after {
   top: 28px;
   right: 6px;
@@ -881,7 +890,7 @@ a {
  }
 
  .card-content {
-  margin: auto 20px 15px 20px;
+  margin: 15px 20px 15px 20px;
   padding: 33px 29px 29px 29px;
  }
 
@@ -964,25 +973,35 @@ a {
  .shop-wrapper {
   padding-right: 35px;
   padding-left: 35px;
-  margin: 0 auto 57px auto;
+  margin: 0 auto 75px auto;
  }
+
  .craft-wrp {
-  gap: 24px;
+  margin: 30px 0 50px;
+  padding: 0 25px;
+  gap: 55px;
+  justify-content: space-between;
  }
 
  .craft-card-wrapper {
-  width: calc((100% / 2) - 12px);
+  width: calc((100% - 70px) / 2);
+  margin: 0;
   padding: 0;
-  margin: 8px auto 19px 0;
  }
+
  .craft-card {
   margin-top: -13px;
   padding-top: 27px;
-  max-width: 290px;
  }
+
  .craft-title {
   font-size: 17px;
   margin-top: 10px;
+ }
+
+ .footer {
+  padding-right: 35px;
+  padding-left: 35px;
  }
 }
 
@@ -1081,6 +1100,7 @@ a {
   max-width: calc((100% / 4) - 3px);
   min-height: 320px;
  }
+
  .trend-card-title {
   font-size: 20px;
   line-height: 24px;
@@ -1089,6 +1109,7 @@ a {
  .card-content {
   padding: 38px 33px 33px 33px;
  }
+
  .content-container {
   margin: 64px auto 0 auto;
  }
@@ -1136,11 +1157,12 @@ a {
  }
 
  .craft-card-wrapper {
+  width: calc(33.33% - 75px);  
   margin: 0;
  }
 
  .craft-card {
-  max-width: 305px;
+  max-width: 100%
  }
 
  .craft-title {
